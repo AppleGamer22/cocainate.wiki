@@ -5,7 +5,7 @@ We love your input! We want to make contributing to this project as easy and tra
 * Proposing new features
 * Becoming a maintainer
 
-## [Questions/Problems](https://github.com/AppleGamer22/cocainate/discussions)
+# [Questions/Problems](https://github.com/AppleGamer22/cocainate/discussions)
 We use GitHub Discussions to answer your questions that might not require an issue ad a pull request.
 
 Available discussion categories:
@@ -15,7 +15,7 @@ Available discussion categories:
 * [Q&A](https://github.com/AppleGamer22/cocainate/discussions/categories/q-a)
 * [Show & Tell](https://github.com/AppleGamer22/cocainate/discussions/categories/show-tell)
 
-## [Submissions](https://guides.github.com/introduction/flow/index.html)
+# [Submissions](https://guides.github.com/introduction/flow/index.html)
 Pull requests are the best way to propose changes to the codebase (we use Github Flow). We actively welcome your pull requests:
 
 > The following workflow uses the [GitHub CLI](https://cli.github.com/) for illustration purposes, so feel free to use other Git compatible tools that you are familiar with.
@@ -68,7 +68,7 @@ gh pr ready [<number> | <url> | <branch>] [flags]
 gh pr close [<number> | <url> | <branch>] [flags]
 ```
 
-## [Bug Reports/Feature Requests](https://github.com/AppleGamer22/cocainate/issues)
+# [Bug Reports/Feature Requests](https://github.com/AppleGamer22/cocainate/issues)
 We use GitHub Issues to track public bugs. Report a bug by opening a new issue.
 
 Your bug reports should have:
@@ -83,7 +83,7 @@ Your bug reports should have:
   * including why you think this might be happening,
   * or stuff you tried that didn't work
 
-## [Coding Style](https://editorconfig.org/)
+# [Coding Style](https://editorconfig.org/)
 Our `.editorconfig` file:
 ```toml
 root = true
@@ -103,7 +103,7 @@ trim_trailing_whitespace = false
 indent_style = space
 indent_size = 2
 ```
-## [License](https://github.com/AppleGamer22/cocainate/blob/master/LICENSE.md)
+# [License](https://github.com/AppleGamer22/cocainate/blob/master/LICENSE.md)
 When you submit code changes, your submissions are understood to be under the same [GNU GPL-3 License](https://choosealicense.com/licenses/gpl-3.0/) that covers the project. Feel free to contact the maintainers if that's a concern.
 
 By contributing, you agree that your contributions will be licensed under its GNU GPL-3 License.
