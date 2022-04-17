@@ -4,44 +4,21 @@ Running the following command will run `go test` on the cmd and internal sub-mod
 make test
 ```
 # Building From Source
-Running the following command will run `go build` for:
-* Linux
-	* AMD/Intel 64-bit processors
-	* ARM 64-bit processors
-	* RISC-V 64-bit processors
-* macOS
-	* AMD/Intel 64-bit processors
-	* ARM 64-bit processors
-* Windows
-	* AMD/Intel 64-bit processors
-	* ARM 64-bit processors
-
+## Development
+* Using the following `make` command will save a `cocainate` binary with the last version tag and the latest git commit hash:
 ```bash
-make build
+make debug
 ```
 
-Building from source for an individual operating system is available via:
-* Linux
+## Release
+* Using the following [GoReleaser](https://github.com/goreleaser/goreleaser) command with a version `git` tag and a clean `git` state:
 ```bash
-make linux
+goreleaser build --rm-dist
 ```
-* macOS
-```bash
-make mac
-```
-* Windows
-```bash
-make windows
-```
-
-All binary artificats are stored in the `bin` child directory in the codebase's root directory.
-
-# Packaging
-Running the following command will package the program binaries and shell (BASH, ZSH, FISH and PowerShell) completion scripts for:
-* Arch Linux Distributions
-* macOS
-* Windows
-
-```bash
-make package
-```
+* All release artificats will stored in the `dist` child directory in the codebase's root directory:
+	* compressed package archives with:
+		* a `cocainate` binary
+		* manual page
+		* shell completion scripts
+	* checksums
+	* change log
